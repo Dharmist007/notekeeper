@@ -1,0 +1,74 @@
+./
+├── .DS_Store
+├── .env
+├── .env.development
+├── .gitignore
+├── .npmrc
+├── README.md
+├── components.json
+├── eslint.config.js
+├── index.html
+├── node_modules/
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── public/
+│   ├── favicon.ico
+│   └── (static assets...)
+├── src/
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── index.css
+│   ├── vite-env.d.ts
+│   ├── api/
+│   │   ├── index.ts
+│   │   ├── Auth/
+│   │   │   ├── authApi.ts
+│   │   │   └── useAuthApi.ts
+│   │   └── aws/
+│   │       ├── awsApi.ts
+│   │       └── useAwsApi.ts
+│   ├── api-helper/
+│   │   └── endpoints/
+│   ├── assets/
+│   ├── components/
+│   │   ├── dashboard/
+│   │   │   ├── Dashboard.tsx
+│   │   │   └── Dashboard.css
+│   │   ├── layout/
+│   │   │   ├── Layout.tsx
+│   │   │   ├── Navbar.tsx
+│   │   │   └── Sidebar.tsx
+│   │   ├── make-notes/
+│   │   │   ├── make-notes.tsx
+│   │   │   └── make-notes.css
+│   │   ├── shared/
+│   │   │   ├── FullPageLoader.tsx
+│   │   │   └── FileUploader.tsx
+│   │   └── ui/
+│   │       ├── button.tsx
+│   │       ├── input.tsx
+│   │       └── dialog.tsx
+│   ├── configs/
+│   ├── constants/
+│   ├── guards/
+│   ├── hooks/
+│   ├── layouts/
+│   ├── lib/
+│   ├── pages/
+│   ├── routes/
+│   │   ├── index.ts
+│   │   ├── protectedRoutes.ts
+│   │   └── publicRoutes.ts
+│   ├── services/
+│   ├── store/
+│   ├── types/
+│   ├── utils/
+│   └── validations/
+├── tailwind.config.js
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
+
+(Generated snapshot of repository tree — excludes contents of node_modules and large public assets.)
