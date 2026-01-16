@@ -22,8 +22,7 @@ export const subjectsApi = {
         try {
             console.log("Deleting subject with id:", id);
             const response = await apiService.delete(
-                DELETE_SUBJECTS_ENDPOINT?.endpoint,
-                { data: { id } }
+                `${DELETE_SUBJECTS_ENDPOINT?.endpoint}/${id}`
             );
             return response?.data;
         } catch (error) {
